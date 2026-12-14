@@ -4,7 +4,7 @@
 # signal stays below -70 dBm for 6 consecutive seconds (3 checks x 2s),
 # then applies a 30-second 5 GHz cooldown to prevent ping-ponging.
 
-THRESHOLD=70
+THRESHOLD=82
 REQUIRED_STRIKES=3
 BAN_MS=30000
 STATE_DIR="/tmp/band-steer-strikes"
