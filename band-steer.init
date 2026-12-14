@@ -1,0 +1,15 @@
+#!/bin/sh /etc/rc.common
+# Procd service for real-time 5 GHz -> 2.4 GHz band steering
+
+START=95
+STOP=10
+
+USE_PROCD=1
+PROG=/usr/sbin/fast-band-steer.sh
+
+start_service() {
+    procd_open_instance
+    procd_set_param command /bin/sh "$PROG"
+    procd_set_param respawn
+    procd_close_instance
+}
